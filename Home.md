@@ -1,0 +1,2 @@
+Welcome to the 11jiji.github.io wiki!
+你觉得速记法是否能AJFHSFHDFID飞机的合法三打哈你发搜嘎科技三打哈科技大说法扩大剪发卡手机第八日女is哇诶巨额罚款尖峰时刻JFJ看SHFCJSHDJNCUNIUI1HIHGZDHdFhfjkSHJFJKSHFKJSN电子工资哦i就
